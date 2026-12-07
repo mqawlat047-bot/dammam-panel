@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mqawlat047-bot.github.io/dammam-panel/sitemap.xml
