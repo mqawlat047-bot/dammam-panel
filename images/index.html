@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مقاول الدمام الشرقي لسندوتش بانل وبرجولات وسواتر</title>
+<meta name="description" content="مقاول الدمام الشرقي لسندوتش بانل، غرف وملاحق ومستودعات، برجولات ومجالس خارجية، ومظلات وسواتر 0552298405">
+<link href="https://googleapis.com" rel="stylesheet">
+<link rel="stylesheet" href="https://cloudflare.com">
+<style>
+:root{--bg:#0b0d10;--card:#151921;--gold:#d4af37;--gold-l:#f3d06b;--gold-d:#aa8822;--txt:#fff;--muted:#b0b8c4;--wa:#25D366;--bdr:rgba(212,175,55,0.28)}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);line-height:1.7;overflow-x:hidden}
+header{background:rgba(11,13,16,.98);border-bottom:1px solid var(--bdr);position:sticky;top:0;z-index:1000}
+.nav-top{max-width:1200px;margin:auto;padding:10px 4%;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--txt)}
+.brand img{width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+.brand h2{font-size:1rem;font-weight:800;color:var(--gold);line-height:1.2}
+.brand span{font-size:.8rem;color:var(--muted);display:block}
+.btn-top{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#000;padding:7px 14px;border-radius:20px;font-weight:800;font-size:.82rem;text-decoration:none;white-space:nowrap}
+.sub-nav{background:#12161e;border-top:1px solid rgba(255,255,255,.07);padding:8px 4%;overflow-x:auto;white-space:nowrap}
+.sub-nav::-webkit-scrollbar{display:none}
+.sub-nav a{display:inline-block;color:var(--txt);text-decoration:none;font-size:.85rem;font-weight:700;padding:4px 12px;margin-left:6px;border-radius:20px;background:rgba(212,175,55,.08);border:1px solid var(--bdr)}
+.hero{min-height:72vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px 5%;background:linear-gradient(to bottom,rgba(11,13,16,.78),rgba(11,13,16,.96)),url('images/s5-1.jpg') center/cover no-repeat}
+.hero-box{max-width:800px}
+.badge{display:inline-block;background:rgba(212,175,55,.15);border:1px solid var(--gold);color:var(--gold-l);padding:5px 16px;border-radius:30px;font-size:.85rem;font-weight:700;margin-bottom:15px}
+.hero h1{font-size:2.2rem;font-weight:800;margin-bottom:15px;background:linear-gradient(to left,#fff,var(--gold-l));-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:var(--muted);font-size:1.05rem;margin-bottom:28px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-d));color:#000;padding:11px 25px;border-radius:50px;text-decoration:none;font-weight:800;font-size:.95rem;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer}
+.btn-wa{background:var(--wa);color:#fff;padding:11px 25px;border-radius:50px;text-decoration:none;font-weight:700;font-size:.95rem;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer}
+.marquee{background:linear-gradient(90deg,var(--gold-d),var(--gold),var(--gold-d));color:#000;padding:11px 0;font-weight:800;overflow:hidden;white-space:nowrap}
+.marquee span{display:inline-block;animation:scroll 22s linear infinite}
+@keyframes scroll{0%{transform:translateX(0)}100%{transform:translateX(50%)}}
+section{padding:55px 5%;max-width:1200px;margin:auto}
+.sec-title{text-align:center;margin-bottom:35px}
+.sec-title h2{font-size:1.85rem;font-weight:800;color:var(--gold);margin-bottom:8px}
+.sec-title p{color:var(--muted)}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--bdr);border-radius:16px;padding:24px}
+.card i{font-size:1.8rem;color:var(--gold);margin-bottom:10px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.94rem}
+.fade-card{background:var(--card);border:1px solid var(--bdr);border-radius:18px;overflow:hidden;margin-bottom:32px}
+.fade-box{position:relative;width:100%;height:320px;overflow:hidden}
+.fade-box img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;animation:fadeAnim 8s infinite}
+.fade-box img:nth-child(2){animation-delay:4s}
+@keyframes fadeAnim{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+.fade-body{padding:24px;text-align:center}
+.fade-body h3{font-size:1.45rem;color:var(--gold);margin-bottom:10px;font-weight:800}
+.fade-body p{color:var(--muted);margin-bottom:18px}
+.video-box{background:var(--card);border:1px solid var(--bdr);border-radius:18px;padding:25px;text-align:center}
+.video-box video{width:100%;max-width:750px;border-radius:14px;border:2px solid var(--gold);margin:15px 0}
+.gal-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.gal-grid img{width:100%;height:160px;object-fit:cover;border-radius:12px;border:1px solid var(--bdr)}
+.btn-table{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:20px 0}
+.t-btn{padding:14px;border-radius:12px;text-align:center;text-decoration:none;font-weight:800;color:#fff;display:flex;flex-direction:column;align-items:center;gap:6px}
+.form-box{background:var(--card);border:1px solid var(--bdr);border-radius:18px;padding:25px;margin-top:20px}
+.form-box input,.form-box select,.form-box textarea{width:100%;padding:12px;margin-bottom:12px;border-radius:10px;border:1px solid rgba(255,255,255,.15);background:var(--bg);color:#fff;font-family:inherit}
+footer{background:#07080a;text-align:center;padding:28px 5%;color:var(--muted);border-top:1px solid var(--bdr)}
+.floats{position:fixed;bottom:18px;left:18px;display:flex;flex-direction:column;gap:10px;z-index:999}
+.floats a{width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.3rem;text-decoration:none;box-shadow:0 4px 15px rgba(0,0,0,.5)}
+</style>
+</head>
+<body>
+<header>
+<div class="nav-top">
+<a href="#" class="brand">
+<img src="images/logo.jpg" alt="شعار مقاول الدمام الشرقي">
+<div>
+<h2>مقاول الدمام الشرقي</h2>
+<span>لسندوتش بانل وبرجولات وسواتر</span>
+</div>
+</a>
+<a href="#contact" class="btn-top">احجز موعدك</a>
+</div>
+<nav class="sub-nav">
+<a href="#about">من نحن</a>
+<a href="#works">أعمالنا الـ 6</a>
+<a href="#video">الأسمنت بورد</a>
+<a href="#gallery">معرض الصور</a>
+<a href="#reviews">آراء العملاء</a>
+<a href="#contact">اتصل بنا</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-box">
+<div class="badge">✦ الدمام والمنطقة الشرقية والرياض — 0552298405 ✦</div>
+<h1>مقاول الدمام الشرقي لسندوتش بانل وبرجولات وسواتر</h1>
+<p>نبدع في توريد وتركيب غرف وملاحق وأسقف السندوتش بانل المعزولة، وتنفيذ أرقى البرجولات والمجالس الخارجية الزجاجية والمظلات والسواتر بأعلى معايير الجودة والضمان.</p>
+<div class="btns">
+<a href="#contact" class="btn-gold"><i class="fas fa-calendar-check"></i> احجز موعدك الآن معنا</a>
+<a href="https://wa.me" target="_blank" class="btn-wa"><i class="fab fa-whatsapp"></i> واتساب 0552298405</a>
+</div>
+</div>
+</div>
+
+<div class="marquee">
+<span>✦ مقاول الشرقية لسندوتش بانل وبرجولات وسواتر — احجز موعدك الآن معنا — للتواصل 0552298405 ✦ &nbsp;&nbsp;&nbsp;&nbsp; ✦ مقاول الشرقية لسندوتش بانل وبرجولات وسواتر — احجز موعدك الآن معنا — للتواصل 0552298405 ✦</span>
+</div>
+
+<section id="about">
+<div class="grid-3">
+<div class="card">
+<i class="fas fa-hard-hat"></i>
+<h3>من نحن</h3>
+<p>مؤسسة متخصصة في أعمال السندوتش بانل والحدادة المعمارية والبرجولات والمجالس الخارجية والسواتر، نعمل بفريق هندسي وفني محترف لخدمة عملائنا بأعلى دقة.</p>
+</div>
+<div class="card">
+<i class="fas fa-bullseye"></i>
+<h3>رسالتنا</h3>
+<p>تقديم حلول بناء وتظليل عصرية تجمع بين العزل الفائق والمتانة والشكل الجمالي الفاخر، مع الالتزام التام بالمواعيد وتقديم أسعار تنافسية ترضي عملاءنا.</p>
+</div>
+<div class="card">
+<i class="fas fa-award"></i>
+<h3>لماذا تختارنا؟</h3>
+<p>نستخدم خامات معتمدة وعوازل حرارية ومائية أصلية، ونوفر معاينة ورفع مقاسات مجانية، مع إشراف مباشر وضمان شامل على كافة أعمال التركيب واللحام.</p>
+</div>
+</div>
+<div style="text-align:center;margin-top:25px"><a href="#contact" class="btn-gold">احجز موعدك معنا</a></div>
+</section>
+
+<section id="works">
+<div class="sec-title">
+<h2>أعمالنا تناسب ذوق عملائنا بلمسات فنية متقنة</h2>
+<p>تشكيلة متكاملة من مشاريعنا المنفذة بأعلى جودة وتشطيب</p>
+</div>
+
+<div class="fade-card">
+<div class="fade-box">
+<img src="images/s1-1.jpg" alt="ملاحق وغرف سندوتش بانل">
+<img src="images/s1-2.jpg" alt="غرف سندوتش بانل معزولة">
+</div>
+<div class="fade-body">
+<h3>1. غرف وملاحق السندوتش بانل المعزولة</h3>
+<p>بناء وتقفيل الغرف والملاحق الخارجية وعلى الأسطح بألواح السندوتش بانل العازلة للحرارة والصوت والماء مع تأسيس الكهرباء والتكييف.</p>
+<a href="#contact" class="btn-gold">احجز موعدك معنا</a>
+</div>
+</div>
+
+<div class="fade-card">
+<div class="fade-box">
+<img src="images/s2-1.jpg" alt="سقف سندوتش بانل للممرات">
+<img src="images/s2-2.jpg" alt="أسقف سندوتش بانل للأسطح">
+</div>
+<div class="fade-body">
+<h3>2. أسقف وتغطيات السندوتش بانل والممرات</h3>
+<p>تغطية أسطح المنازل والمستودعات والممرات الجانبية بألواح سندوتش بانل عالية السماكة تضمن عزلاً حرارياً فائقاً وحماية كاملة من الأمطار.</p>
+<a href="#contact" class="btn-gold">سارع بالحجز</a>
+</div>
+</div>
+
+<div class="fade-card">
+<div class="fade-box">
+<img src="images/s3-1.jpg" alt="برجولات حديثة مضيئة">
+<img src="images/s3-2.jpg" alt="جلسات خارجية مودرن">
+</div>
+<div class="fade-body">
+<h3>3. البرجولات العصرية وجلسات الحدائق المضيئة</h3>
+<p>تصميم وتنفيذ برجولات حديدية وخشبية مودرن مدمجة بالإضاءة المخفية والديكورات الجدارية لتحويل حديقة منزلك إلى منتجع خاص.</p>
+<a href="#contact" class="btn-gold">احجز موعدك معنا</a>
+</div>
+</div>
+<div class="fade-card">
+<div class="fade-box">
+<img src="images/s4-1.jpg" alt="برجولة لكسان شفاف">
+<img src="images/s4-2.jpg" alt="برجولة خشبية للحدائق">
+</div>
+<div class="fade-body">
+<h3>4. برجولات اللكسان والجلسات العائلية</h3>
+<p>تركيب برجولات مغطاة بألواح اللكسان الشفاف المقاوم للكسر أو الخشب المعالج، مما يسمح بمرور الإضاءة الطبيعية مع حماية تامة من العوامل الجوية.</p>
+<a href="#contact" class="btn-gold">سارع بالحجز</a>
+</div>
+</div>
+
+<div class="fade-card">
+<div class="fade-box">
+<img src="images/s5-1.jpg" alt="مجلس خارجي زجاجي">
+<img src="images/s5-2.jpg" alt="مجلس خارجي متكامل">
+</div>
+<div class="fade-body">
+<h3>5. المجالس الخارجية الفاخرة (تسليم مفتاح)</h3>
+<p>تنفيذ المجالس الخارجية الزجاجية والملكية بتشطيبات راقية من الداخل والخارج، شاملة العزل الحراري والأسقف الديكورية والإنارة الحديثة.</p>
+<a href="#contact" class="btn-gold">احجز موعدك معنا</a>
+</div>
+</div>
+
+<div class="fade-card">
+<div class="fade-box">
+<img src="images/s6-1.jpg" alt="مظلة سيارة مقوسة">
+<img src="images/s6-2.jpg" alt="ساتر حوش مجدول أبيض">
+</div>
+<div class="fade-body">
+<h3>6. مظلات السيارات المقوسة وسواتر الأحواش</h3>
+<p>تفصيل وتركيب مظلات السيارات المقوسة والمزخرفة بالليزر وسواتر الأحواش المجدولة والشرائح لتوفير أعلى درجات الخصوصية والحماية لسيارتك ومنزلك.</p>
+<a href="#contact" class="btn-gold">سارع بالحجز</a>
+</div>
+</div>
+</section>
+
+<section id="video">
+<div class="video-box">
+<div class="sec-title" style="margin-bottom:10px">
+<h2>تنفيذ الأسمنت بورد طبقتين من الداخل</h2>
+<p>شاهد دقة التأسيس والتشطيب الداخلي للغرف والملاحق باستخدام ألواح الأسمنت بورد المزدوجة لعزل متكامل ومتانة تدوم طويلاً</p>
+</div>
+<video controls preload="metadata" poster="images/s1-1.jpg">
+<source src="images/video.mp4" type="video/mp4">
+</video>
+<br>
+<a href="#contact" class="btn-gold">احجز موعدك معنا</a>
+</div>
+</section>
+
+<section id="gallery">
+<div class="sec-title">
+<h2>معرض صور أعمالنا المنفذة ومواصفاتها</h2>
+<p>تفاصيل وخامات مشاريعنا المنفذة بأعلى جودة في الدمام والشرقية</p>
+</div>
+<div class="grid-3">
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g1.jpg" style="width:100%;height:210px;object-fit:cover" alt="برجولة مودرن">
+<div style="padding:16px"><h3 style="color:var(--gold)">برجولة جلسة خارجية مودرن</h3><p>هيكل حديدي معالج ضد الصدأ مع تكسية عشب جداري وإضاءة دافئة للحدائق.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g2.jpg" style="width:100%;height:210px;object-fit:cover" alt="مظلة مقوسة">
+<div style="padding:16px"><h3 style="color:var(--gold)">مظلة سيارة مقوسة بزخرفة ليزر</h3><p>تصميم هندسي مقوس بتغطية PVC كوري عالي الكثافة عازل للحرارة والأشعة فوق البنفسجية.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g3.jpg" style="width:100%;height:210px;object-fit:cover" alt="مظلة كابولي">
+<div style="padding:16px"><h3 style="color:var(--gold)">مظلة سيارة كابولي معلقة</h3><p>تثبيت خلفي بقواعد فولاذية متينة بدون أعمدة أمامية لتسهيل حركة ودخول السيارات.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g5.jpg" style="width:100%;height:210px;object-fit:cover" alt="سقف زجاجي">
+<div style="padding:16px"><h3 style="color:var(--gold)">تغطية سقف زجاجي سيكوريت</h3><p>ألواح زجاج مقوى ومزدوج مع إطارات ألمنيوم وحديد معزولة بالكامل ضد تسرب المياه والغبار.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g6.jpg" style="width:100%;height:210px;object-fit:cover" alt="مظلة قماش">
+<div style="padding:16px"><h3 style="color:var(--gold)">مظلة مواقف قماش مشدود</h3><p>تغطية مساحات الأحواش الواسعة بقماش بولي إيثيلين وقماش PVC مقاوم للرياح والحرارة.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g7.jpg" style="width:100%;height:210px;object-fit:cover" alt="برجولة حديقة">
+<div style="padding:16px"><h3 style="color:var(--gold)">برجولة حديقة مفتوحة</h3><p>تصميم عصري بشرائح متوازية تمنح تظليلاً جزئياً وتهوية مثالية للجلسات العائلية.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g8.jpg" style="width:100%;height:210px;object-fit:cover" alt="برجولة مضيئة">
+<div style="padding:16px"><h3 style="color:var(--gold)">برجولة حديدية بإضاءة جدارية</h3><p>تشطيب دهان فرن حراري مع تأسيس تمديدات الكهرباء والإضاءة المخفية المقاومة للرطوبة.</p></div>
+</div>
+<div class="card" style="padding:0;overflow:hidden">
+<img src="images/g9.jpg" style="width:100%;height:210px;object-fit:cover" alt="ملحق سندوتش بانل">
+<div style="padding:16px"><h3 style="color:var(--gold)">تقفيل ملحق سندوتش بانل علوي</h3><p>ألواح سندوتش بانل معزولة بالفوم عالي الكثافة لتغطية الأسطح والملاحق بأعلى كفاءة عزل.</p></div>
+</div>
+</div>
+<div style="text-align:center;margin-top:25px"><a href="#contact" class="btn-gold">سارع بالحجز</a></div>
+</section>
+
+
+<section id="reviews">
+<div class="sec-title">
+<h2>شهود من عملائنا</h2>
+<p>ثقة عملائنا هي سر نجاحنا وتميزنا</p>
+</div>
+<div class="grid-3">
+<div class="card">
+<i class="fas fa-quote-right"></i>
+<p>"ما شاء الله تبارك الله، شغلهم في تركيب ملحق السندوتش بانل مع الأسمنت بورد من الداخل قمة في النظافة والعزل، والتزموا بالوقت المتفق عليه بالضبط."</p>
+<h3 style="color:var(--gold);margin-top:12px">أبو فهد القحطاني</h3>
+</div>
+<div class="card">
+<i class="fas fa-quote-right"></i>
+<p>"نفذوا لي برجولة خارجية ومظلة سيارة مقوسة في الحوش، تشطيب راقي وحديد سميك ودهان ممتاز. أنصح بالتعامل معهم وبقوة."</p>
+<h3 style="color:var(--gold);margin-top:12px">م. عبدالله الدوسري</h3>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="sec-title">
+<h2>اتصل بنا واحصل على معاينة وتسعيرة مجانية</h2>
+<p>اجعل مساحتك الخارجية تحفة فنية تجمع بين الفخامة والعزل المتكامل! فريقنا جاهز للرد على استفساراتكم وتنفيذ طلباتكم بأسرع وقت وأعلى جودة.</p>
+</div>
+
+<div class="btn-table">
+<a href="https://wa.me" target="_blank" class="t-btn" style="background:#25D366"><i class="fab fa-whatsapp fa-2x"></i><span>واتساب مباشر</span></a>
+<a href="tel:0552298405" class="t-btn" style="background:#d4af37;color:#000"><i class="fas fa-phone-alt fa-2x"></i><span>اتصال 0552298405</span></a>
+<a href="https://tiktok.com" target="_blank" class="t-btn" style="background:#111;border:1px solid #444"><i class="fab fa-tiktok fa-2x"></i><span>حساب تيك توك</span></a>
+<a href="https://google.com" target="_blank" class="t-btn" style="background:#1c2536;border:1px solid var(--gold)"><i class="fas fa-map-marker-alt fa-2x" style="color:var(--gold)"></i><span>موقعنا على الخريطة</span></a>
+</div>
+
+<div class="form-box">
+<h3 style="color:var(--gold);margin-bottom:15px;text-align:center">نموذج الحجز السريع عبر الواتساب</h3>
+<form id="waForm">
+<input type="text" id="cName" placeholder="الاسم الكريم" required>
+<input type="tel" id="cPhone" placeholder="رقم الجوال" required>
+<input type="text" id="cCity" placeholder="المدينة / الحي" required>
+<select id="cService">
+<option value="غرف وملاحق سندوتش بانل">غرف وملاحق سندوتش بانل</option>
+<option value="أسقف سندوتش بانل ومستودعات">أسقف سندوتش بانل ومستودعات</option>
+<option value="برجولات ومجالس خارجية">برجولات ومجالس خارجية</option>
+<option value="مظلات سيارات وسواتر">مظلات سيارات وسواتر</option>
+</select>
+<textarea id="cNotes" rows="3" placeholder="تفاصيل إضافية أو المساحة التقريبية..."></textarea>
+<button type="submit" class="btn-wa" style="width:100%;justify-content:center;font-size:1.05rem"><i class="fab fa-whatsapp"></i> إرسال الطلب عبر واتساب</button>
+</form>
+</div>
+<div style="margin-top:28px;background:var(--card);border:1px solid var(--bdr);border-radius:18px;padding:18px;text-align:center">
+<h3 style="color:var(--gold);margin-bottom:12px">📍 موقعنا: شارع مكة المكرمة — الدمام</h3>
+<a href="https://google.com" target="_blank" style="display:block;text-decoration:none;background:radial-gradient(circle at center,#1d2636 0%,#0d1117 100%);border:1px solid var(--gold);border-radius:14px;padding:35px 20px;margin-bottom:10px">
+<i class="fas fa-map-marked-alt" style="font-size:3rem;color:var(--gold);margin-bottom:12px"></i>
+<h4 style="color:#fff;font-size:1.15rem;margin-bottom:6px">شارع مكة المكرمة — الدمام، المنطقة الشرقية</h4>
+<p style="color:var(--muted);font-size:.9rem">اضغط هنا لعرض الموقع والاتجاهات مباشرة عبر خرائط جوجل</p>
+</a>
+
+<div style="margin-top:12px">
+<a href="https://google.com" target="_blank" class="btn-gold" style="font-size:.9rem;padding:9px 20px"><i class="fas fa-directions"></i> افتح الموقع في خرائط جوجل (شارع مكة - الدمام)</a>
+</div>
+
+</div>
+</section>
+
+<div class="marquee">
+<span>★ تصميم وبرمجة &lt;/&gt; كود الأسطورة LEGEND CODE لتصميم مواقع جوجل ★ احترافية وسرعة أرشفة ★ &nbsp;&nbsp;&nbsp;&nbsp; ★ تصميم وبرمجة &lt;/&gt; كود الأسطورة LEGEND CODE لتصميم مواقع جوجل ★ احترافية وسرعة أرشفة ★</span>
+</div>
+
+<footer>
+<p style="color:var(--gold);font-weight:800">مقاول الدمام الشرقي لسندوتش بانل وبرجولات وسواتر</p>
+<p>الدمام — شارع مكة المكرمة والمنطقة الشرقية | للتواصل: 0552298405</p>
+<p style="font-size:.85rem;margin-top:8px">© 2026 جميع الحقوق محفوظة</p>
+</footer>
+
+<div class="floats">
+<a href="https://wa.me" target="_blank" style="background:#25D366"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:0552298405" style="background:#d4af37;color:#000"><i class="fas fa-phone-alt"></i></a>
+</div>
+
+<script>
+document.getElementById('waForm').addEventListener('submit', function(e) {
+e.preventDefault();
+var n = document.getElementById('cName').value;
+var p = document.getElementById('cPhone').value;
+var c = document.getElementById('cCity').value;
+var s = document.getElementById('cService').value;
+var d = document.getElementById('cNotes').value;
+var t = "السلام عليكم، طلب حجز موعد من الموقع:%0A• الاسم: " + n + "%0A• الجوال: " + p + "%0A• المدينة/الحي: " + c + "%0A• الخدمة: " + s + "%0A• تفاصيل: " + (d || "لا يوجد");
+window.open("https://wa.me" + t, "_blank");
+});
+</script>
+</body>
+</html>
